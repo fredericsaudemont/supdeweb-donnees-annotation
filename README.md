@@ -8,6 +8,7 @@ Jeudi 10 décembre 2026, de 9h00 à 13h00, en binômes (un trinôme si vous ête
 - Textes à annoter : [textes-inception.zip](https://drive.google.com/file/d/1aziAxqoKXlJ6JZfoICLafDjbWKo5CIh9/view), un dossier par lot
 - Lots : [Fiches de lot](https://docs.google.com/document/d/1DeIpiSIai3He0-v29e6M6WDdd4NLY6KV-x36Sr3vywg/edit)
 - Gabarits (fiche corpus et guide) et Sheet d'accord : dans le dossier Drive de votre binôme
+- Corrigé : [CORRIGE.md](CORRIGE.md)
 
 ## Tuto express INCEpTION
 
@@ -147,6 +148,7 @@ Objectif : mesurer votre accord, comprendre vos désaccords et corriger le guide
 ```
 supdeweb-donnees-annotation/
 ├── README.md                    # énoncé et tuto INCEpTION
+├── CORRIGE.md                   # réponses attendues, publiées à la fin du cours
 └── notebooks/
     └── tp1_acquisition.ipynb    # étape 1 : collecte d'articles Wikinews
 ```
