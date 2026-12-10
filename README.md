@@ -5,8 +5,6 @@ Jeudi 10 décembre 2026, de 9h00 à 13h00, en binômes (un trinôme si vous ête
 ## Liens
 
 - Notebook de l'étape 1 : [ouvrir dans Colab](https://colab.research.google.com/github/fredericsaudemont/supdeweb-donnees-annotation/blob/main/notebooks/tp1_acquisition.ipynb)
-- Textes à annoter : [textes-inception.zip](https://drive.google.com/file/d/1aziAxqoKXlJ6JZfoICLafDjbWKo5CIh9/view), un dossier par lot
-- Lots : [Fiches de lot](https://docs.google.com/document/d/1DeIpiSIai3He0-v29e6M6WDdd4NLY6KV-x36Sr3vywg/edit)
 - Gabarits (fiche corpus et guide) et Sheet d'accord : dans le dossier Drive de votre binôme
 - Corrigé : [CORRIGE.md](CORRIGE.md)
 
@@ -26,7 +24,7 @@ Chacun sur son poste, de préférence avant le cours : environ 350 Mo à téléc
 **3. Créer son projet** : la fenêtre Create new project s'ouvre seule à la première connexion, sinon cliquez sur New project.
 
 - En bas de la fenêtre, désactivez Include example documents, puis cliquez sur le modèle Entity annotation.
-- **Textes** : téléchargez et dézippez [textes-inception.zip](https://drive.google.com/file/d/1aziAxqoKXlJ6JZfoICLafDjbWKo5CIh9/view). Settings, Documents : icône dossier de Files to import, sélectionnez les 11 fichiers du dossier de votre lot (lot_A à lot_F), Format Plain text, Import.
+- **Textes** : téléchargez et dézippez textes-inception.zip. Settings, Documents : icône dossier de Files to import, sélectionnez les 11 fichiers du dossier de votre lot (lot_A à lot_F), Format Plain text, Import.
 - **Thème** : Settings, Layers, Create : nom Thème, type Document metadata, cochez Singleton, Save. À droite, Create : nom thème, type Primitive: String, Save.
 - **Étiquette DATE** : Settings, Tagsets, Named Entity tags ; sous Tags, Create, nom DATE, Save (la liste fournie n'a pas de date).
 - **Suggestions** : Settings, Recommenders : pour chacun des deux recommandeurs, décochez Enabled, puis Save, sinon INCEpTION propose des entités en gris.
