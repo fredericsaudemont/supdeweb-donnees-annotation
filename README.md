@@ -33,7 +33,8 @@ Chacun sur son poste, de préférence avant le cours : environ 350 Mo à téléc
 **4. Annoter**
 
 - Annotation, dans le menu du projet, puis choisissez un document.
-- **Entités** : sélectionnez les mots, puis, à droite, choisissez dans la liste value PER, ORG, LOC ou DATE, aucune autre étiquette (ni OTH, ni deriv, ni part). Tout s'enregistre seul ; pour corriger, cliquez sur l'annotation, puis sur la corbeille rouge à droite.
+- **Mode** : en haut à droite, cliquez sur le 3e bouton après l'ancre (Token-level au survol) : un span peut alors couvrir plusieurs tokens, comme Raymond Kopa. En Single tokens only, INCEpTION refuse les noms de plusieurs mots.
+- **Entités** : sélectionnez les mots ; le span s'affiche avec (Named entity). À droite, ouvrez la liste du champ value (flèche) et choisissez PER, ORG, LOC ou DATE, aucune autre étiquette (ni OTH, ni deriv, ni part). Tout s'enregistre seul ; pour corriger, cliquez sur l'annotation, puis sur la corbeille rouge à droite.
 - **Thème** : icône étiquettes à gauche (Document Metadata), puis tapez le thème et appuyez sur Entrée.
 - **Texte terminé** : icône coche au-dessus du texte (Toggle state) ; le document passe en Read-only.
 
